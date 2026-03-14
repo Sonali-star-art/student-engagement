@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "DermaAI",
+    "slug": "dermaai",
+    "version": "1.0.0",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "requireFullScreen": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "DermaAI needs camera access for skin analysis",
+        "NSLocationWhenInUseUsageDescription": "DermaAI needs location access to find nearby dermatologists"
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": { "newArchEnabled": false },
+          "ios": { "newArchEnabled": false }
+        }
+      ],
+      [
+        "expo-camera",
+        { "cameraPermission": "Allow DermaAI to access your camera" }
+      ],
+      [
+        "expo-location",
+        { "locationAlwaysAndWhenInUsePermission": "Allow DermaAI to access your location" }
+      ]
+    ]
+  }
+}
